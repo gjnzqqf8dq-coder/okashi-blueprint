@@ -845,7 +845,7 @@ html.tv .tvline small{display:block;margin-top:1.1em;font:400 clamp(9px,.78vw,13
     window.SHELF_NEW_ON = localStorage.getItem('okb_shelf')==='new';
   }catch(e){ window.STAND = qs.get('stand')==='1'; window.SHELF_NEW_ON = qs.get('shelf')==='new'; }
   // タブが並んだときに何の画面か一目で分かるようにする（先頭に用途を置く）
-  document.title = window.STAND ? (window.SHELF_NEW_ON?'【会場iPad・架空】おかしの設計図':'【会場iPad】おかしの設計図') : '【スマホ配布】おかしの設計図';
+  document.title = window.STAND ? (window.SHELF_NEW_ON?'【会場iPad・架空】おかしの設計図':'【会場iPad】おかしの設計図') : 'おかしの設計図 — OKASHI BLUEPRINT';
   document.write('<scr'+'ipt src="'+((window.STAND&&!window.SHELF_NEW_ON)?'particles.js':'shelf609.js')+'"><\/scr'+'ipt>');
 })();
 </script>
